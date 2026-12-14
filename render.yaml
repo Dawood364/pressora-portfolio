@@ -1,0 +1,18 @@
+# Render Blueprint: one Node web service serves both the React site and the API.
+services:
+  - type: web
+    name: pressora-portfolio
+    runtime: node
+    plan: free
+    buildCommand: npm --prefix client ci --include=dev && npm --prefix client run build && npm --prefix server ci --omit=dev
+    startCommand: npm --prefix server start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: SERVE_CLIENT
+        value: "true"
+      # Optional: add your MongoDB Atlas connection string in the Render dashboard.
+      # Without it the site works and the contact form falls back to WhatsApp.
+      - key: MONGODB_URI
+        sync: false
