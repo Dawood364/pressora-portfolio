@@ -3,8 +3,8 @@
 //
 //  Content rules:
 //  • "challenge" / "solution" are project summaries, NOT client quotes.
-//  • "platform" is only filled in where verified. All seven stores were
-//    checked against their public HTML (Shopify CDN assets present).
+//  • "platform" is only filled in where verified. Every site was
+//    checked against its public HTML (Shopify CDN / WordPress + WooCommerce assets).
 //  • "features" list only what is visible on the live site / screenshot.
 //  • No metrics, revenue or testimonials — add real ones only if you have them.
 //
@@ -227,6 +227,96 @@ export const projects = [
     ],
     platform: ['Shopify'],
     images: img('maison-cottonverse'),
+  },
+  {
+    slug: 'topshops',
+    name: 'Top Shops',
+    url: 'https://topshops.pk/',
+    category: 'Home Storage & Organization E-commerce',
+    markets: ['Pakistan'],
+    color: '#c8102e',
+    summary:
+      'A home storage and organization store for storage bags, drawer organizers, travel gear and household essentials.',
+    overview:
+      'Top Shops sells smart storage solutions for home, travel and everyday life: storage bags, drawer partitions, hanging organizers, shoe storage, jewelry organizers, travel and toiletry bags, laundry care and more, delivered across Pakistan.',
+    challenge:
+      'Organize a very large catalogue spread across 20+ product categories so shoppers can browse easily and find the right organizer without getting lost.',
+    approach:
+      'Give every category its own entry point (a multi-row menu, homepage category rows and an icon-based category grid) and put the flat-rate shipping offer up front to reduce hesitation at checkout.',
+    solution:
+      'A WooCommerce store built with Elementor, featuring a curated-collections hero, a flat-rate shipping banner, category-by-category product rows, a "Popular Product Categories" icon grid and promotional collection banners.',
+    features: [
+      'Curated-collections hero slider with category cards',
+      'Multi-row navigation covering 20+ categories',
+      'Flat-rate shipping banner (Rs 200 anywhere in Pakistan)',
+      'Category product rows: storage bags, drawer partitions, travel gear and more',
+      'Sale badges with original and discounted prices',
+      '“Popular Product Categories” icon grid',
+      'Promotional banners for shoe storage, picnic and cosmetic pouches',
+      'Product search, WhatsApp and social links in the header',
+    ],
+    platform: ['WordPress', 'WooCommerce', 'Elementor'],
+    images: img('topshops'),
+  },
+  {
+    slug: 'anabia-fatima',
+    name: 'Anabia Fatima',
+    url: 'https://anabiafatima.store/',
+    category: "Women's Fashion E-commerce",
+    markets: ['Pakistan'],
+    color: '#7a1f3d',
+    summary:
+      "A women's clothing brand offering Dhanak, Khaddar, Linen and Lawn 3-piece collections with an elegant, editorial feel.",
+    overview:
+      "Anabia Fatima is a women's fashion store offering embroidered and printed suits across Dhanak, Airjet Dhanak, Khaddar, Linen and Lawn 3PC collections, with a focus on elegant design and quality fabrics.",
+    challenge:
+      'Present seasonal fabric collections in a way that feels premium and editorial, while keeping it easy to shop by fabric type.',
+    approach:
+      'Lead with large fashion photography and a rich burgundy palette, organize the range by fabric collection, and use storytelling sections to build trust in quality and style.',
+    solution:
+      'A refined Shopify storefront with a full-width hero, fabric collection cards, a "Just dropped" product row, editorial brand banners, a philosophy section, customer reviews and an Instagram feed.',
+    features: [
+      'Delivery-charges announcement bar',
+      'Full-width fashion hero slider',
+      'Collection cards by fabric (Dhanak, Khaddar, Airjet Dhanak, Linen, Lawn 3PC)',
+      '“Just dropped” products with sale and sold-out badges',
+      '“The art of dressing” editorial banner',
+      'Brand philosophy section with image collage',
+      'Customer reviews slider',
+      'Instagram feed and newsletter sign-up',
+    ],
+    platform: ['Shopify'],
+    images: img('anabia-fatima'),
+  },
+  {
+    slug: 'elara-luxe',
+    name: 'Elara Luxe',
+    url: 'https://elaraluxe.store/',
+    category: 'Jewellery E-commerce',
+    markets: ['Pakistan'],
+    color: '#4f7a63',
+    summary:
+      'A jewellery store for elegant, anti-tarnish rings, bracelets, handcuffs, earrings and necklaces.',
+    overview:
+      'Elara Luxe is a jewellery brand selling elegant stainless-steel, anti-tarnish rings, necklaces, earrings, bracelets and handcuffs, designed to be worn every day.',
+    challenge:
+      'Showcase small, detailed products attractively and build trust with new customers, while clearly communicating delivery and payment terms.',
+    approach:
+      'Use warm, close-up product photography with a soft green brand palette, make categories easy to browse visually, and surface payment, delivery and real customer feedback early.',
+    solution:
+      'A polished Shopify storefront with a hero slider, visual category carousel, best-sellers with discount badges, split promotional banners, a USP ticker, customer-feedback screenshots and an Instagram gallery.',
+    features: [
+      'Payment-terms announcement bar',
+      'Hero slider for featured collections',
+      '“Shop by Category” visual carousel',
+      'Best Selling products with discount and “New” badges plus wishlist',
+      'Split promotional banners for Handcuffs and Rings',
+      'Scrolling USP ticker (free delivery over Rs 3000, payment options)',
+      '“Happy Customers” feedback screenshot carousel',
+      'Instagram gallery and footer contact details',
+    ],
+    platform: ['Shopify'],
+    images: img('elara-luxe'),
   },
 ];
 

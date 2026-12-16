@@ -15,7 +15,7 @@ const hrefs = await page.$$eval('a[href^="https://wa.me"]', (as) => as.map((a) =
 check(`WhatsApp links (${hrefs.length}) all use 923286809179`, hrefs.length > 5 && hrefs.every((h) => h.startsWith('https://wa.me/923286809179?text=')));
 const ext = await page.$$eval('a[target=_blank]', (as) => as.every((a) => a.rel.includes('noopener')));
 check('external links have rel=noopener', ext);
-const live = await page.$$eval('a', (as) => as.filter((a) => a.textContent.includes('View Live Website')).map((a) => a.href));
+const live = await page.$$eval('a', (as) => as.filter((a) => a.textContent.includes('Live Website')).map((a) => a.href));
 console.log('  live links:', live.join(' '));
 const imgsNoAlt = await page.$$eval('img', (is) => is.filter((i) => !i.hasAttribute('alt')).length);
 check('all images have alt', imgsNoAlt === 0);

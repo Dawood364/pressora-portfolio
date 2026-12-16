@@ -11,7 +11,7 @@ export default function Projects() {
           align="center"
           eyebrow="Selected Work"
           title={<>Our <span className="text-accent">Projects</span></>}
-          intro="Seven live e-commerce projects across fashion, food, wellness and sustainable products, serving customers in the UK, USA, Germany, Pakistan and the UAE."
+          intro={`${projects.length} live e-commerce projects on Shopify and WordPress, across fashion, jewellery, food, wellness, home and sustainable products, serving customers in the UK, USA, Germany, Pakistan and the UAE.`}
         />
         {/* Centered wrap: 3 per row on desktop, 2 on tablet, 1 on mobile; the last row is centered. */}
         <div className="flex flex-wrap justify-center gap-6">

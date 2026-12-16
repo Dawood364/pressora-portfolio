@@ -1,11 +1,12 @@
 // Converts raw screenshots into optimized WebP assets for the portfolio.
-// Usage: node optimize-images.mjs <sourceDir> <clientPublicDir>
+// Usage: node optimize-images.mjs <sourceDir> <clientPublicDir> [file=slug,file=slug]
+// With a mapping argument only those files are processed and brand assets are left untouched.
 import sharp from 'sharp';
 import fs from 'node:fs';
 import path from 'node:path';
 
-const [src, pub] = process.argv.slice(2);
-const map = {
+const [src, pub, mapArg] = process.argv.slice(2);
+const map = mapArg ? Object.fromEntries(mapArg.split(',').map((kv) => kv.split('='))) : {
   '1.png': 'autoglow', '2.png': 'rovelinen', '3.png': 'minabakes', '4.png': 'minimap',
   '5.png': 'socialmart', '6.png': 'maison-cottonverse', '7.png': 'naturasak',
 };
@@ -29,6 +30,7 @@ for (const [file, slug] of Object.entries(map)) {
   }
   console.log('done', slug, width, height);
 }
+if (mapArg) process.exit(0);
 const logo = path.join(src, '8.png');
 await sharp(logo).resize(256).png().toFile(path.join(pub, 'images', 'brand', 'logo.png'));
 await sharp(logo).resize(96).webp({ quality: 90 }).toFile(path.join(pub, 'images', 'brand', 'logo-sm.webp'));

@@ -2,7 +2,7 @@
 import { chromium } from 'playwright-core';
 const [base, out] = process.argv.slice(2);
 const browser = await chromium.launch({ executablePath: 'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe' });
-const routes = ['/', '/projects/autoglow', '/projects/naturasak', '/projects/nope'];
+const routes = ['/', '/projects/topshops', '/projects/anabia-fatima', '/projects/elara-luxe', '/projects/nope'];
 for (const [name, vp] of [['desktop', { width: 1440, height: 900 }], ['mobile', { width: 390, height: 844 }]]) {
   const page = await browser.newPage({ viewport: vp });
   const errs = [];
